@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { content } from "@/lib/content";
 import "./v2.css";
 
-const pageTitle = `${content.brand.name} | Building Enduring Businesses`;
+const pageTitle = `${content.brand.name} | Portfolio & Company History`;
 
 export const metadata: Metadata = {
   title: pageTitle,
