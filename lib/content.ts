@@ -145,8 +145,8 @@ export const content: SiteContent = {
     eyebrow: "Our founder",
     headingLines: ["From insurance agent", "to software founder."],
     paragraphs: [
-      "Brian Greenberg founded True Blue Life Insurance in 2005. Helping customers compare policies exposed a gap. A quick quote meant little if the customer couldn’t qualify for the coverage.",
-      "That experience led to Quoteplicity, where agents can compare rates and check carrier guidelines in one place. Across the portfolio, we use the same approach. We start with the work people do every day and build tools to make it easier.",
+      "Brian Greenberg founded True Blue Life Insurance in 2005. As an agent, he saw customers compare prices only to discover that a health condition ruled out their first choice.",
+      "That experience led to Quoteplicity, where agents can compare rates and check carrier guidelines in one place. We take the same approach across the portfolio, building tools around the work people do every day.",
     ],
   },
 

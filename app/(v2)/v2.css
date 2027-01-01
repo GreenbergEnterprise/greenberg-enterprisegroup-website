@@ -298,6 +298,7 @@ body:before {
   background: var(--orange);
 }
 .hero h1 {
+  text-wrap: balance;
   font-size: clamp(58px, 6.6vw, 102px);
   line-height: 0.99;
   margin-bottom: 30px;
