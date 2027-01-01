@@ -514,6 +514,8 @@ body:before {
   margin-top: 56px;
 }
 .company {
+  display: flex;
+  flex-direction: column;
   position: relative;
   background: var(--panel);
   border: 1px solid var(--line);
@@ -637,6 +639,7 @@ body:before {
   background: rgba(255, 255, 255, 0.6);
 }
 .company-description {
+  flex-grow: 1;
   color: var(--muted);
   font-size: 17px;
   line-height: 1.75;
@@ -1047,6 +1050,7 @@ footer {
 }
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 34px;
   font-size: 14px;
   font-weight: 700;

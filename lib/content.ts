@@ -5,9 +5,7 @@
  * place. This module can be replaced by (or backed by) a database fetch that
  * returns the same `SiteContent` shape — the
  * page components consume the typed object and do not care where it comes from.
- *
- * Content mirrors the live site at
- * https://greenberg-enterprise-group.greenbergb.chatgpt.site/
+
  */
 
 export interface NavLink {
@@ -116,7 +114,7 @@ export const content: SiteContent = {
   brand: {
     name: "Greenberg Enterprise Group",
     legalName: "Greenberg Enterprise Group, LLC",
-    tagline: "Building enduring businesses.",
+    tagline: "We build and grow businesses.",
     email: EMAIL,
   },
 
@@ -128,34 +126,34 @@ export const content: SiteContent = {
 
   hero: {
     eyebrow: "Operator-led holding company",
-    headline: "We build enduring businesses.",
-    lede: "We invest in and operate exceptional businesses across insurance, technology, and digital markets.",
+    headline: "We build and grow businesses.",
+    lede: "Greenberg Enterprise Group brings together Brian Greenberg’s work in insurance, software, financial services, marketing and e-commerce.",
     ctaLabel: "Explore Our Portfolio",
     ctaHref: "#portfolio",
     imageAlt: "Monumental limestone architecture in warm sunlight",
     snapshotTitle: "Portfolio snapshot",
     snapshot: [
-      { value: "04", label: "Active companies" },
-      { value: "03", label: "Successful exits" },
-      { value: "20+", label: "Years operating" },
+      { value: "06", label: "Portfolio businesses" },
+      { value: "03", label: "Business sales" },
+      { value: "20+", label: "Years of experience" },
     ],
   },
 
   intro: {
     num: "01",
     label: "Who we are",
-    eyebrow: "Built from the operator's seat",
-    headingLines: ["Patient ownership.", "Practical experience."],
+    eyebrow: "Our founder",
+    headingLines: ["From insurance agent", "to software founder."],
     paragraphs: [
-      "Greenberg Enterprise Group is a founder-led holding company built around a simple conviction: the best businesses solve real problems, earn trust, and improve with time.",
-      "We bring more than two decades of experience building companies in regulated, complex markets. Our work combines industry knowledge, digital distribution, software, and disciplined execution.",
+      "Brian Greenberg founded True Blue Life Insurance in 2005. Helping customers compare policies exposed a gap. A quick quote meant little if the customer couldn’t qualify for the coverage.",
+      "That experience led to Quoteplicity, where agents can compare rates and check carrier guidelines in one place. Across the portfolio, we use the same approach. We start with the work people do every day and build tools to make it easier.",
     ],
   },
 
   portfolio: {
     num: "02",
     label: "Current portfolio",
-    heading: "Companies we're building for the long term.",
+    heading: "Our businesses and brands.",
     companies: [
       {
         index: "01",
@@ -164,7 +162,7 @@ export const content: SiteContent = {
         name: "Quoteplicity",
         meta: ["Operating", "Portfolio company"],
         description:
-          "A digital distribution platform helping insurance agencies quote, qualify, automate, and serve clients more effectively.",
+          "Life insurance agents use Quoteplicity to compare quotes from over 50 carriers, check underwriting guidelines and follow up with clients. Software teams can connect through its API.",
         visit: {
           label: "Visit company",
           href: "https://quoteplicity.com",
@@ -178,7 +176,7 @@ export const content: SiteContent = {
         name: "Insurancy",
         meta: ["Operating", "Portfolio company"],
         description:
-          "A modern, independent life insurance agency combining trusted guidance with a more thoughtful digital buying experience.",
+          "An independent life insurance agency where shoppers compare quotes online and connect with an agent to complete an application.",
         visit: {
           label: "Visit company",
           href: "https://insurancy.com",
@@ -190,19 +188,39 @@ export const content: SiteContent = {
         monogram: "S",
         kicker: "Financial Services",
         name: "Six Oaks Advisory Partners",
-        meta: ["In development", "New venture"],
+        meta: ["Wealth management", "Introductions"],
         description:
-          "A newly formed referral and advisory consulting firm connecting high-net-worth individuals, families, and business owners with trusted wealth management and financial planning relationships.",
-        stage: "Building now",
+          "Six Oaks introduces families and business owners to wealth management professionals. The firm may receive compensation for introductions.",
+        visit: { label: "Visit Six Oaks", href: "https://sixoaksadvisorypartners.com" },
       },
       {
         index: "04",
+        monogram: "R",
+        kicker: "Marketing Services",
+        name: "Rocket Llama",
+        meta: ["Home services", "Marketing automation"],
+        description:
+          "Rocket Llama helps home service businesses attract customers and turn new inquiries into appointments with digital marketing, AI phone receptionists and automated follow-up.",
+        visit: { label: "Visit Rocket Llama", href: "https://rocketllamalabs.com" },
+      },
+      {
+        index: "05",
+        monogram: "T",
+        kicker: "Life Insurance",
+        name: "True Blue Life Insurance",
+        meta: ["Founded in 2005", "Operating brand"],
+        description:
+          "Brian built True Blue into a nationwide online life insurance agency. He continues to own and operate True Blue after selling Insurist.com in December 2024.",
+        stage: "Founder-led",
+      },
+      {
+        index: "06",
         monogram: "W",
         kicker: "Commercial Supply & E-Commerce",
         name: "Wholesale Warehouse Supply",
         meta: ["Operating", "Affiliated operating company"],
         description:
-          "A family-operated commercial supply company serving thousands of customers nationwide through specialized e-commerce brands, dependable fulfillment, and long-standing manufacturer relationships.",
+          "This family business supplies workplaces with janitorial products, office essentials and touch-free restroom equipment through two online stores.",
         brands: [
           { label: "Wholesale Janitorial Supply", href: "https://wholesalejanitorialsupply.com" },
           { label: "TouchFree Concepts", href: "https://touchfreeconcepts.com" },
@@ -216,27 +234,27 @@ export const content: SiteContent = {
     num: "03",
     label: "Our approach",
     eyebrow: "How we create value",
-    heading: "We don't invest from a distance.",
+    heading: "How we work with each business.",
     principles: [
       {
         num: "01",
         title: "Build with purpose",
-        body: "We start with durable customer problems, not temporary trends.",
+        body: "We ask customers where they get stuck, whether they’re comparing insurance or ordering supplies.",
       },
       {
         num: "02",
         title: "Operate actively",
-        body: "Strategy matters, but execution compounds. We work inside the businesses we own.",
+        body: "We work with the people who handle calls, process orders and help customers decide.",
       },
       {
         num: "03",
         title: "Use technology wisely",
-        body: "We apply software and automation where they make people more capable and service more human.",
+        body: "We automate repeat tasks such as sending reminders and updating inventory so people have more time for customers.",
       },
       {
         num: "04",
         title: "Think in decades",
-        body: "We favor patient decisions, aligned incentives, and reputations built one customer at a time.",
+        body: "We look at what brings customers back and use their feedback to guide the next product decision.",
       },
     ],
   },
@@ -244,28 +262,28 @@ export const content: SiteContent = {
   history: {
     num: "04",
     label: "Selected history",
-    heading: "Built, grown, and successfully transitioned.",
+    heading: "Businesses and brands sold.",
     exits: [
       {
         id: "exit-bjg-digital",
         category: "Digital services",
         name: "BJG Digital",
-        note: "Built, operated, and successfully acquired",
-        status: "Successful Exit",
+        note: "Digital marketing and automation for home service businesses.",
+        status: "Sold Dec 2025",
       },
       {
         id: "exit-insurist-true-blue",
         category: "Digital insurance",
-        name: "Insurist / True Blue Life Insurance",
-        note: "Built into a nationally recognized online agency and acquired",
-        status: "Successful Exit",
+        name: "Insurist.com",
+        note: "An online insurance comparison brand built within True Blue Life Insurance.",
+        status: "Sold Dec 2024",
       },
       {
         id: "exit-seo-services-internet-marketing",
         category: "Digital marketing & SEO",
         name: "SEO Services Internet Marketing LLC",
-        note: "Built, operated, and successfully acquired",
-        status: "Successful Exit",
+        note: "Search engine optimization and digital marketing services.",
+        status: "Sold 2012",
       },
     ],
   },
@@ -279,10 +297,12 @@ export const content: SiteContent = {
 
   footer: {
     links: [
+      { label: "Brian Greenberg", href: "https://briangreenberg.com" },
+      { label: "History", href: "#history" },
       { label: "About", href: "#about" },
       { label: "Portfolio", href: "#portfolio" },
       { label: "Approach", href: "#approach" },
     ],
-    copyrightYear: 2026,
+    copyrightYear: 2027,
   },
 };

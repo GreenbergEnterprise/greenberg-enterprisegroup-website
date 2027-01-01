@@ -92,7 +92,7 @@ export default function Home() {
               {hero.eyebrow}
             </p>
             <h1 data-reveal style={{ "--d": ".08s" } as React.CSSProperties}>
-              {accent(hero.headline, "enduring")}
+              {accent(hero.headline, "grow")}
             </h1>
             <p className="hero-lede" data-reveal style={{ "--d": ".16s" } as React.CSSProperties}>
               {hero.lede}
@@ -112,7 +112,7 @@ export default function Home() {
               className="photo-frame frame-globe"
               data-tilt="6"
               role="img"
-              aria-label="Rotating 3D globe with live global network connections"
+              aria-label="Animated globe illustrating connected markets"
             >
               <GlobeLive busy />
             </div>
@@ -264,7 +264,7 @@ export default function Home() {
         <div className="band-overlay" aria-hidden="true" />
         <div className="band-content" data-reveal>
           <p className="eyebrow">{brand.name}</p>
-          <p className="band-tagline">{accent(brand.tagline, "enduring")}</p>
+          <p className="band-tagline">{accent(brand.tagline, "grow")}</p>
         </div>
       </div>
 
