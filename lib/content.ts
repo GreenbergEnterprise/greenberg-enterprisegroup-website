@@ -210,7 +210,7 @@ export const content: SiteContent = {
         name: "True Blue Life Insurance",
         meta: ["Founded in 2005", "Operating brand"],
         description:
-          "Brian built True Blue into a nationwide online life insurance agency. He continues to own and operate True Blue after selling Insurist.com in December 2024.",
+          "Brian built True Blue into a nationwide online life insurance agency. He continues to own and operate True Blue after selling Insurist.com in Janember 2024.",
         stage: "Founder-led",
       },
       {
@@ -276,7 +276,7 @@ export const content: SiteContent = {
         category: "Digital insurance",
         name: "Insurist.com",
         note: "An online insurance comparison brand built within True Blue Life Insurance.",
-        status: "Sold Dec 2024",
+        status: "Sold Jan 2024",
       },
       {
         id: "exit-seo-services-internet-marketing",
